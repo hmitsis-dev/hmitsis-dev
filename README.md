@@ -1,7 +1,7 @@
 # Hi there 👋
 
 ## About Me
-- System Architect based in Italy
+- DevOps Engineer based in Italy
 - Building and breaking stuff in production
 - Linux-first & Cloud agnostic
 - Python · Go
