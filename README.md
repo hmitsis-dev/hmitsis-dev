@@ -1,11 +1,7 @@
 # Hi, I'm Harry 👋
 
-### Infrastructure Engineer & DevOps | Python Developer
-
-I spend my days building and breaking stuff...designing infrastructure, containerizing applications, and writing Python or Go to automate operations. 
-
+### Infrastructure Engineer & Python Developer bridging high-availability systems architecture with production full-stack web applications and mathematical data modeling.
 ---
-
 ## Quick Links
 * 🌐 [Personal Website](https://hmitsis-dev.github.io/personalwebsite/)
 * 💼 [LinkedIn](https://www.linkedin.com/in/charilaos-mitsis-5220401bb/)
