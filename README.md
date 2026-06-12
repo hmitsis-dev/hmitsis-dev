@@ -1,18 +1,13 @@
-# Hi there 👋
+# Hi, I'm Harry 👋
 
-## About Me
-- DevOps Engineer based in Italy
-- Building and breaking stuff in production
-- Linux-first & Cloud agnostic
-- Python · Go
-- Docker · Kubernetes
-- AWS Certified Solutions Architect
+### Infrastructure Engineer & DevOps | Python Developer
 
-### Now working with: 
-- Website for property management for a friend: https://dkproperties.gr/el/
-- Website for cloud & ai provivers api status: https://wasitdown.dev/ ( Not updated cause Neon changed the free tier for networking ).
-- Many unfinished tools or half working for Raspberry & cheap VPS 
+I spend my days designing infrastructure, containerizing applications, and writing Python or Go to automate operations. 
 
-## Connect
-- [Website](#)
-- [LinkedIn](#)
+Down below, you'll find a mixed bag of my work: core DevOps/K8s setups, open-source tools, data/finance scripts, and custom automation running on cheap VPS instances and Raspberry Pis.
+
+---
+
+## Quick Links
+* 🌐 [Personal Website](https://hmitsis-dev.github.io/personalwebsite/)
+* 💼 [LinkedIn](https://www.linkedin.com/in/charilaos-mitsis-5220401bb/)
