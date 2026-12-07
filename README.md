@@ -1,11 +1,19 @@
-# Hi, I'm Harry 👋
+# Hi, I'm Harry
 
-### DevOps Engineer: bridging high-availability systems architecture with production full-stack web applications
+### DevOps Engineer · Cloud & Infrastructure · Web Security · Self-hosted AI
 
-- Building and breaking stuff in production
-- https://dkproperties.gr/el/ Real estate site built for a property management agency in Corinth, Greece. Django + Tailwind, with a focus on SEO and trust signals for local search
-- https://wasitdown.dev/ Status tracker for cloud & AI provider APIs. Currently paused — Neon changed their free-tier networking and broke the setup, on the list to fix.
----
-## Quick Links
-* 🌐 [Personal Website](https://hmitsis-dev.github.io/personalwebsite/)
-* 💼 [LinkedIn](https://www.linkedin.com/in/charilaos-mitsis-5220401bb/)
+Currently at Zucchetti Hospitality. I build and break systems. Sometimes in production.
+
+**Projects**
+- [dkproperties.gr](https://dkproperties.gr/el/): real estate site. Django, Wagtail, Tailwind.
+- [elisium961.com](https://www.elisium961.com/): exhibition stand company. Astro and Hono on Cloudflare.
+- **astrocious** (private): self-hosted AI lab on a small ARM server.
+
+**Tools**
+- Infra: Terraform · Ansible · Docker · Kubernetes · HAProxy
+- Cloud: Azure · AWS · Cloudflare
+- Observability: Grafana · Loki · OpenTelemetry
+- Security: Wazuh · Tailscale
+- Code: Python · TypeScript · Astro · Hono
+
+**Links:** [Website](https://hmitsis-dev.github.io/personalwebsite/) · [LinkedIn](https://www.linkedin.com/in/charilaos-mitsis-5220401bb/)
