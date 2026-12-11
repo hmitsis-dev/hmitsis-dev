@@ -1,8 +1,8 @@
 # Hi, I'm Harry
 
-### DevOps Engineer · Cloud & Infrastructure · Web Security · Self-hosted AI
+### DevOps Engineer · Cloud & Infrastructure · Web Security · AI
 
-Currently at Zucchetti Hospitality. I build and break systems. Sometimes in production.
+Currently at Zucchetti. I build and break systems. Sometimes in production.
 
 **Projects**
 - [dkproperties.gr](https://dkproperties.gr/el/): real estate site. Django, Wagtail, Tailwind.
